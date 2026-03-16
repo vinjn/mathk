@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Kangaroo Quest</title>
+    <meta
+      name="description"
+      content="A playful website that helps kids build Math Kangaroo skills with smart strategies, guided lessons, and practice rounds."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">MK</span>
+            <div>
+              <p class="eyebrow">Math Kangaroo Quest</p>
+              <h1>Train curious kids to think like puzzle champions.</h1>
+            </div>
+          </div>
+          <a class="top-link" href="#practice">Jump to Practice</a>
+        </nav>
+
+        <section class="hero-grid">
+          <div class="hero-copy">
+            <p class="lead">
+              Learn the habits behind strong Math Kangaroo performance: spotting patterns,
+              reading carefully, testing ideas, and choosing smart shortcuts.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#pathways">Explore Learning Paths</a>
+              <a class="button button-secondary" href="#practice">Start a Practice Round</a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>3</strong><span>guided skill tracks</span></li>
+              <li><strong>12</strong><span>strategy ideas for tricky problems</span></li>
+              <li><strong>∞</strong><span>fresh practice combinations</span></li>
+            </ul>
+          </div>
+
+          <aside class="hero-card">
+            <p class="card-label">Today’s mission</p>
+            <h2>Beat the Puzzle Trail</h2>
+            <p>
+              Build confidence with one short lesson, one strategy reminder, and one
+              challenge question at a time.
+            </p>
+            <div class="mission-steps">
+              <div>
+                <span>1</span>
+                <p>Warm up with visual patterns</p>
+              </div>
+              <div>
+                <span>2</span>
+                <p>Use elimination on multiple-choice traps</p>
+              </div>
+              <div>
+                <span>3</span>
+                <p>Explain the answer out loud</p>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </header>
+
+      <main>
+        <section class="section" id="pathways">
+          <div class="section-heading">
+            <p class="eyebrow">Learning Paths</p>
+            <h2>Practice the exact thinking Math Kangaroo rewards.</h2>
+          </div>
+          <div class="path-grid">
+            <article class="feature-card mint">
+              <h3>Pattern Detective</h3>
+              <p>
+                Train your eyes to notice repeating shapes, number rhythms, and hidden
+                rules before doing long calculations.
+              </p>
+              <ul>
+                <li>Find the next step in a sequence</li>
+                <li>Notice odd-one-out clues fast</li>
+                <li>Translate pictures into number ideas</li>
+              </ul>
+            </article>
+            <article class="feature-card coral">
+              <h3>Logic Jumper</h3>
+              <p>
+                Learn how to test possibilities, reject impossible answers, and make clean,
+                calm decisions under pressure.
+              </p>
+              <ul>
+                <li>Work backwards from the choices</li>
+                <li>Use elimination before full solving</li>
+                <li>Break big puzzles into smaller parts</li>
+              </ul>
+            </article>
+            <article class="feature-card gold">
+              <h3>Speed Tactician</h3>
+              <p>
+                Build time sense so kids know when to solve, skip, guess smartly, and come
+                back with a better idea.
+              </p>
+              <ul>
+                <li>Choose easier wins first</li>
+                <li>Spot shortcut arithmetic</li>
+                <li>Save brainpower for high-value puzzles</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section strategy-band">
+          <div class="section-heading narrow">
+            <p class="eyebrow">Coach Tips</p>
+            <h2>Twelve quick habits that make a real difference.</h2>
+          </div>
+          <div class="strategy-grid" id="strategyGrid"></div>
+        </section>
+
+        <section class="section showcase">
+          <div class="showcase-copy">
+            <p class="eyebrow">Why It Works</p>
+            <h2>Math Kangaroo is not just about being fast at arithmetic.</h2>
+            <p>
+              The best scores come from flexible thinking. Kids need to read carefully,
+              spot structure, compare choices, and stay relaxed when the puzzle feels odd.
+              This website turns those habits into repeatable mini-missions.
+            </p>
+          </div>
+          <div class="showcase-panels">
+            <article>
+              <h3>Read the question twice</h3>
+              <p>
+                Many mistakes happen before the math starts. Circle key words and ask what
+                the puzzle is really requesting.
+              </p>
+            </article>
+            <article>
+              <h3>Sketch, table, or test</h3>
+              <p>
+                A tiny drawing or list can reveal the pattern faster than jumping into long
+                equations.
+              </p>
+            </article>
+            <article>
+              <h3>Explain the answer</h3>
+              <p>
+                If a kid can explain why an option works, they are much more likely to keep
+                the idea for the next contest.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section practice-section" id="practice">
+          <div class="section-heading">
+            <p class="eyebrow">Practice Arena</p>
+            <h2>Generate kid-friendly Math Kangaroo style challenges.</h2>
+          </div>
+          <div class="practice-layout">
+            <form class="control-panel" id="practiceForm">
+              <label>
+                Grade band
+                <select id="gradeBand">
+                  <option value="early">Grades 1-2</option>
+                  <option value="middle" selected>Grades 3-4</option>
+                  <option value="upper">Grades 5-6</option>
+                </select>
+              </label>
+              <label>
+                Puzzle family
+                <select id="topic">
+                  <option value="mixed" selected>Mixed Kangaroo Round</option>
+                  <option value="pattern">Patterns</option>
+                  <option value="logic">Logic</option>
+                  <option value="arithmetic">Arithmetic</option>
+                  <option value="word">Word Problems</option>
+                  <option value="geometry">Geometry</option>
+                  <option value="counting">Counting</option>
+                  <option value="divisibility">Number Theory</option>
+                  <option value="measurement">Time and Money</option>
+                  <option value="fractions">Fractions</option>
+                </select>
+              </label>
+              <label>
+                Challenge level
+                <select id="difficulty">
+                  <option value="easy">Easy</option>
+                  <option value="medium" selected>Medium</option>
+                  <option value="hard">Hard</option>
+                </select>
+              </label>
+              <button class="button button-primary" type="submit">Create New Challenge</button>
+              <div class="scoreboard">
+                <div>
+                  <span>Score</span>
+                  <strong id="scoreValue">0</strong>
+                </div>
+                <div>
+                  <span>Streak</span>
+                  <strong id="streakValue">0</strong>
+                </div>
+                <div>
+                  <span>Badges</span>
+                  <strong id="badgeValue">0</strong>
+                </div>
+              </div>
+            </form>
+
+            <article class="challenge-card">
+              <div class="challenge-head">
+                <p class="card-label">Current challenge</p>
+                <span id="challengeMeta">Mixed Kangaroo Round • Grades 3-4 • Medium</span>
+              </div>
+              <h3 id="questionText">Press “Create New Challenge” to begin.</h3>
+              <div class="answer-grid" id="answerGrid"></div>
+              <div class="feedback" id="feedbackBox">
+                Pick an answer to see a hint and explanation.
+              </div>
+              <button class="button button-secondary" id="nextQuestion" type="button">
+                Next Question
+              </button>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="answerButtonTemplate">
+      <button class="answer-option" type="button"></button>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
